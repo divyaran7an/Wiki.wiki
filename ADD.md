@@ -28,11 +28,11 @@ Screens:
 ## MVP Milestones
 
 Week 3:
--Add Facebook Login/Signup
--Add getting started page(Collecting Data)
--Add a settings page
--Add a search page and a results page
+-Add Facebook Login/Signup(20 mins)
+-Add getting started page(Collecting Data)(Half Day)
 Week 4:
+-Add a settings page(2 hrs)
+-Add a search page and a results page(5 hrs)
 -Add a profile page
 -Add a messaging page
 Week 5:
